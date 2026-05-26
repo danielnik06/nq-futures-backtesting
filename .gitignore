@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+
+.env
+.venv/
+venv/
+.matplotlib-cache/
+
+# Market data artifacts should stay local.
+*.dbn.zst
+*.parquet
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
